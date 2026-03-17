@@ -1,0 +1,6 @@
+# Kernel build artifacts
+*.o
+*.ko
+*.mod.*
+*.cmd
+*.symvers
